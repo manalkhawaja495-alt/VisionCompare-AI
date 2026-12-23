@@ -10,15 +10,53 @@ pinned: false
 
 # VisionCompare AI
 
-**A comparative analysis of SwiftFormer-S (ICCV 2023) and RepViT-M0.9 (CVPR 2024), with a live Three.js visualization.**
+A comparative analysis of SwiftFormer-S (ICCV 2023) and RepViT-M0.9 (CVPR 2024), with interactive Three.js visualization.
 
-Both papers tackle efficient image classification. The project reuses the authors' publicly available pretrained weights rather than claiming to train the architectures from scratch. Both checkpoints and their licenses are included. The frontend and FastAPI backend are served by one process; deploying the Docker Space makes the website and REST API live at the same URL. The assignment's Gradio suggestion is optional; FastAPI provides a documented, directly callable API.
+## Project Overview
 
-## 1. Run on Windows (HP or Dell)
+VisionCompare AI compares two lightweight deep learning architectures for efficient image classification. Both models use original pretrained ImageNet weights and classify images into 1,000 categories.
 
-1. Extract the ZIP. Open the `VisionCompare-AI` folder in VS Code.
-2. Open Terminal (PowerShell). Python 3.10–3.12 recommended.
-3. Execute these commands **inside the project folder**:
+The system compares prediction confidence, inference time, model parameters, model size, and classification accuracy.
+
+## Live Deployment Links
+
+- GitHub Repository: https://github.com/manalkhawaja495-alt/VisionCompare-AI
+- Hugging Face Space: https://huggingface.co/spaces/manal-mk/visioncompare-ai
+- Live Website: https://manal-mk-visioncompare-ai.static.hf.space
+- SwiftFormer Model: https://huggingface.co/manal-mk/visioncompare-swiftformer
+- RepViT Model: https://huggingface.co/manal-mk/visioncompare-repvit
+- Live API Documentation: https://special-yodel-g4v56p6jjx5q29v9x-7860.app.github.dev/docs
+
+## Key Features
+
+- Image classification using two pretrained models
+- Side-by-side model comparison
+- Interactive 3D visualization
+- Top 5 predictions
+- Prediction confidence scores
+- Real-time inference measurements
+- Model parameter and size comparison
+- Experimental benchmark results
+- FastAPI REST API
+- Swagger API documentation
+
+## Technologies Used
+
+- Python
+- PyTorch
+- FastAPI
+- Uvicorn
+- timm
+- Hugging Face
+- GitHub Codespaces
+- HTML, CSS and JavaScript
+- Three.js
+
+## 1. Run Locally on Windows
+
+Open the VisionCompare-AI folder in VS Code.
+
+Create a virtual environment and install dependencies:
 
 ```powershell
 py -3 -m venv .venv
@@ -26,89 +64,257 @@ py -3 -m venv .venv
 python -m pip install --upgrade pip
 python -m pip install --index-url https://download.pytorch.org/whl/cpu torch torchvision
 python -m pip install -r requirements.txt
+```
+
+Start the application:
+
+```powershell
 python -m uvicorn app:app --host 127.0.0.1 --port 7860
 ```
 
-If activation is blocked, do not change global security settings; use `.\.venv\Scripts\python.exe -m pip install ...` and `.\.venv\Scripts\python.exe -m uvicorn app:app --host 127.0.0.1 --port 7860` instead. You can also double-click `start_windows.bat`. Allow the initial dependency installation to finish. This requires Internet and several GB of storage; the supplied weights eliminate a second model download. No Node.js is required because Three.js is vendored locally.
+Alternatively, run:
+
+```powershell
+.\.venv\Scripts\python.exe -m uvicorn app:app --host 127.0.0.1 --port 7860
+```
+
+Local URLs:
 
 - Website: http://127.0.0.1:7860
-- Interactive API Swagger: http://127.0.0.1:7860/docs
-- Health: http://127.0.0.1:7860/api/health
+- API Documentation: http://127.0.0.1:7860/docs
+- Health Check: http://127.0.0.1:7860/api/health
 - Benchmark: http://127.0.0.1:7860/api/benchmark
 
-To stop, press Ctrl+C. To start again after installation, activate the existing environment and run only the uvicorn command. On Linux/macOS create `python3 -m venv .venv`, run `source .venv/bin/activate`, then the same pip and uvicorn commands.
+Press Ctrl+C to stop the server.
 
-## 2. How it works
+## 2. Project Structure
 
-- `model.py`: shared RGB preprocessing (bicubic resize, center crop 224x224, ImageNet normalization); loads the two original safetensors checkpoints, evaluates both with `torch.inference_mode()`, converts logits into probabilities using softmax, returns top 5 classes and forward-pass milliseconds. All 1,000 labels are preserved.
-- `app.py`: FastAPI server; `/api/predict` accepts multipart field `file`; validates image size and decodability; calls the same pipeline; `/api/benchmark` reads measured metrics.
-- `frontend/`: HTML, CSS and JavaScript, with actual Three.js WebGL scene, OrbitControls, upload, error/loading states, and live bars representing the top probability. The model motifs are conceptual, not literal internal layers or feature activations.
-- `evaluate.py`: identical sample, preprocessing, top-1 and top-5 metrics for both models, CPU batch size 1, warmups, alternating inference order. The individual predictions and timings are saved in CSV.
-- `weights/`: the original author-trained weights distributed by timm, configuration files and upstream licenses.
-- `results/`: measured benchmark JSON and per-image predictions CSV. Paper numbers are separately labeled.
-- `publish_hf.py`: optional, authenticated deployment script (does not contain credentials).
-- `docs/`: report, class presentation, demo guidance and viva notes.
+| File or Folder | Description |
+|---|---|
+| app.py | FastAPI backend |
+| model.py | Model loading, preprocessing and predictions |
+| evaluate.py | Model performance evaluation |
+| frontend/ | User interface and 3D visualization |
+| weights/ | Pretrained model checkpoints and licenses |
+| results/ | Experimental benchmark and predictions |
+| tests/ | API testing |
+| requirements.txt | Python dependencies |
+| publish_hf.py | Original model and Docker deployment script |
+| publish_static.py | Hugging Face Static Space deployment |
+| Dockerfile | Optional Docker configuration |
+| start_windows.bat | Windows startup script |
 
-**Confidence vs accuracy:** confidence is the model's softmax score for one image. Accuracy is the percentage of correctly classified labeled images. A high confidence is not a guarantee of correctness.
+## 3. Model Architectures
 
-## 3. Run the benchmark again
+### SwiftFormer-S
 
-The papers both used ImageNet-1K. To avoid testing on a subset that may overlap their original training images, this project uses a seeded sample of the ImageNetV2 matched-frequency test set (10,000 images, same 1,000 class indices). The separate test-set paper is a dataset reference, not one of the two compared papers. Download from the authors' Hub dataset (about 1.26 GB):
+- Published at ICCV 2023
+- Hybrid transformer architecture
+- Efficient additive attention mechanism
+- Designed for efficient image classification
+- Uses pretrained ImageNet weights
 
-https://huggingface.co/datasets/vaishaal/ImageNetV2/resolve/main/imagenetv2-matched-frequency.tar.gz
+### RepViT-M0.9
 
-Save outside the repository and run:
+- Published at CVPR 2024
+- Lightweight convolutional neural network
+- Inspired by Vision Transformer design principles
+- Designed for efficient mobile vision applications
+- Uses pretrained ImageNet weights
+
+## 4. Dataset and Preprocessing
+
+Both models were originally trained on ImageNet-1K.
+
+For comparative evaluation, this project uses a randomly selected sample of 300 images from the ImageNetV2 matched-frequency test dataset, covering 250 classes.
+
+Both models receive identical preprocessing:
+
+- RGB image conversion
+- Resize and center crop to 224 x 224
+- ImageNet normalization
+- Tensor conversion
+
+The models perform classification across 1,000 categories.
+
+Dataset source:
+
+https://huggingface.co/datasets/vaishaal/ImageNetV2
+
+## 5. Experimental Results
+
+The following results were measured on a CPU using the same 300-image test sample.
+
+| Metric | SwiftFormer-S | RepViT-M0.9 |
+|---|---:|---:|
+| Top-1 Accuracy | 58.33% | 62.00% |
+| Top-5 Accuracy | 82.67% | 85.33% |
+| Mean Inference Time | 41.04 ms | 42.55 ms |
+| Model Parameters | 6.09 M | 5.49 M |
+| Checkpoint Size | 23.31 MiB | 21.20 MiB |
+
+RepViT achieved higher classification accuracy and used fewer parameters, while SwiftFormer achieved slightly lower average inference time in this experiment.
+
+Inference times may vary depending on hardware and runtime conditions.
+
+These results are separate from the original research papers' published ImageNet-1K results.
+
+## 6. Evaluation Method
+
+The evaluation uses:
+
+- 300 test images
+- Random seed 42
+- Identical preprocessing for both models
+- CPU-based inference
+- Batch size of 1
+- Warm-up runs
+- Alternating inference order
+- Top-1 and Top-5 accuracy measurements
+- Forward-pass inference timing
+
+The complete benchmark results are stored in:
+
+- results/benchmark.json
+- results/predictions.csv
+
+To repeat the evaluation, download the ImageNetV2 matched-frequency archive and run:
 
 ```powershell
 python evaluate.py --archive "C:\path\imagenetv2-matched-frequency.tar.gz" --samples 300 --seed 42
 ```
 
-Use `--samples 10000` for full-set testing if time and resources permit. Results vary by hardware. The script selects the sample before seeing model predictions. Do not compare the subset accuracy directly against the published full ImageNet-1K accuracy as if it were a reproduction. The local implementation is unfused; checkpoint file size and loaded parameter count may differ from paper deployment architecture statistics. Timing excludes upload, preprocessing and softmax. The median and p95 are also saved.
+## 7. Cloud Deployment
 
-## 4. Publish model repositories and live Hugging Face website (free CPU)
+The project uses two connected cloud platforms:
 
-You need your own Hugging Face account. The project has been built to run locally; **public publication requires your own account authorization.**
+### Hugging Face
 
-1. Sign in at https://huggingface.co/ and open https://huggingface.co/settings/tokens. Create a token with permission to create/write the repositories in your account.
-2. In your local VS Code terminal, inside the activated environment, run `hf auth login`. Paste the token into the private terminal prompt only; never paste it into the code, chat, report or GitHub.
-3. Run `python publish_hf.py --confirm-public`. This creates two public model repositories with the original checkpoint and attribution, and a public Docker Space named `visioncompare-ai` containing the API, UI, benchmark and checkpoints. Choose `--space-name visioncompare-ai-team` if the default name conflicts. Review the script first; it updates files in repositories with those exact names if they already exist.
-4. Open the Space URL printed by the script. Wait until the build says Running. Open the app and test an upload. The Space's direct app URL (open the Space in a new tab) serves `/api/predict`, `/api/health` and `/docs` on the same domain.
-5. Keep the printed links in `docs/published_links.json`. Add them to the report and slides prior to final submission. The Space may sleep on free CPU and take time to wake; no paid GPU is necessary. Test the live URL before class.
+Hugging Face hosts the public Static Space frontend and the two model repositories.
 
-If you prefer manual upload: create two public **Model** repositories and one **Docker** Space (CPU Basic), upload the relevant weights under `model.safetensors` plus config/license and a model card; upload `README.md`, `Dockerfile`, `.dockerignore`, `requirements.txt`, `app.py`, `model.py`, `weights/`, `frontend/`, and `results/benchmark.json` to the Space root. Don't upload any secrets or venv files.
+### GitHub Codespaces
 
-## 5. GitHub repository
+GitHub Codespaces hosts the FastAPI backend responsible for loading both models and generating real predictions.
 
-Create an empty public repository named `VisionCompare-AI` in your own GitHub account, then use the local Git terminal. Check `.gitignore` before adding files. The two weights are each under GitHub's 100 MB file limit. You can additionally exclude `weights/*.safetensors` if you prefer downloading from the original Hub models instead; the loader supports that fallback. The Docker Space upload should retain both weights for offline startup. Make sure the final repo has the source, README, and the tested public Space link.
+The original Docker Space deployment could not be completed because the account encountered a subscription requirement. Therefore, the project uses a Static Space connected to an external cloud backend.
 
-```powershell
-git init
-git add .
-git commit -m "VisionCompare AI research comparison"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/VisionCompare-AI.git
-git push -u origin main
+### Start the Cloud Backend
+
+Open the existing GitHub Codespace and run:
+
+```bash
+python -m uvicorn app:app --host 0.0.0.0 --port 7860
 ```
 
-Use your verified username and repo URL. Authenticate through GitHub's official flow. Do not embed passwords or tokens in URLs. If Git is not installed, upload the files using GitHub's web interface. The live frontend URL is the direct Hugging Face Space app URL; a separate GitHub Pages site is unnecessary.
+If dependencies are not installed, install them first:
 
-## 6. API example
+```bash
+python -m pip install --index-url https://download.pytorch.org/whl/cpu torch torchvision
+python -m pip install -r requirements.txt
+```
 
-Local PowerShell (specify `curl.exe` to avoid PowerShell alias):
+Open the Ports tab and forward port 7860.
+
+For the public demonstration, set its visibility to Public.
+
+The Codespace must remain active for live predictions to work. If it stops because of inactivity, restart it, run the backend again, and check port visibility.
+
+The static frontend and saved benchmark remain available independently of the backend.
+
+### Update the Hugging Face Frontend
+
+After signing in to Hugging Face and confirming that the cloud backend is running:
+
+```powershell
+.\.venv\Scripts\python.exe publish_static.py --confirm-public
+```
+
+If the backend URL changes, provide its new HTTPS address using the --api-url argument.
+
+Never store access tokens or passwords in source code.
+
+## 8. API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /api/health | Check backend status |
+| GET | /api/benchmark | Retrieve benchmark results |
+| POST | /api/predict | Generate predictions from both models |
+| GET | /docs | Interactive Swagger documentation |
+
+Example API request:
 
 ```powershell
 curl.exe -X POST -F "file=@frontend/samples/example-1.jpg" http://127.0.0.1:7860/api/predict
 ```
 
-Or use Swagger `/docs` and click Try it out. After deployment, replace the local base URL with the direct Space app URL. Response includes labels, confidence (%), latency (ms), parameter count, weight size (MiB), and top 5 classes. The models run on CPU; results are generated by the actual checkpoint, never by canned predictions.
+The API returns predicted classes, confidence scores, inference times, model parameters, checkpoint sizes and top five predictions.
 
-## 7. Sources and license
+Confidence represents the model's score for an individual prediction. It is not the same as overall classification accuracy.
 
-1. Shaker, A. et al. (2023). *SwiftFormer: Efficient Additive Attention for Transformer-based Real-time Mobile Vision Applications*. IEEE/CVF ICCV. DOI: https://doi.org/10.1109/ICCV51070.2023.01598 . Open paper: https://openaccess.thecvf.com/content/ICCV2023/html/Shaker_SwiftFormer_Efficient_Additive_Attention_for_Transformer-Based_Real-Time_Mobile_Vision_Applications_ICCV_2023_paper.html . Original code: https://github.com/Amshaker/SwiftFormer . Author-trained weights: https://huggingface.co/timm/swiftformer_s.dist_in1k .
-2. Wang, A. et al. (2024). *RepViT: Revisiting Mobile CNN From ViT Perspective*. IEEE/CVF CVPR. DOI: https://doi.org/10.1109/CVPR52733.2024.01506 . IEEE: https://ieeexplore.ieee.org/document/10657330 . Original code: https://github.com/THU-MIG/RepViT . Author-trained weights: https://huggingface.co/timm/repvit_m0_9.dist_300e_in1k .
-3. Recht, B. et al. (2019). *Do ImageNet Classifiers Generalize to ImageNet?* ICML. https://proceedings.mlr.press/v97/recht19a.html . Dataset: https://huggingface.co/datasets/vaishaal/ImageNetV2 .
-4. PyTorch: https://pytorch.org/ ; timm: https://huggingface.co/docs/timm ; FastAPI: https://fastapi.tiangolo.com/ ; Three.js: https://threejs.org/ (MIT license included in frontend/vendor); Hugging Face Docker Spaces: https://huggingface.co/docs/hub/spaces-sdks-docker . Pillow: https://python-pillow.org/ ; safetensors: https://huggingface.co/docs/safetensors/ .
+## 9. Team Collaboration
 
-Both upstream model licenses are included. The original model papers and code are credited, and the project creates no new model-training claims. Sample pictures are evaluation-set excerpts for educational demonstration; original image rights remain with their owners. You are responsible for reviewing source licenses and your institution's rules before public posting. Only upload your own non-sensitive images to the public Space.
+VisionCompare AI is a collaborative academic project.
 
-Swagger UI assets are bundled locally from https://github.com/swagger-api/swagger-ui (Apache-2.0; see `frontend/vendor/SWAGGER-LICENSE.txt`), so `/docs` does not require an external CDN.
+Both team members use a shared GitHub repository to manage source code, development, testing, research and documentation.
+
+Team members can retrieve the latest changes using:
+
+```bash
+git pull origin main
+```
+
+## 10. Research References
+
+### Research Paper 1
+
+SwiftFormer: Efficient Additive Attention for Transformer-based Real-time Mobile Vision Applications.
+
+IEEE/CVF International Conference on Computer Vision, 2023.
+
+- DOI: https://doi.org/10.1109/ICCV51070.2023.01598
+- Original Repository: https://github.com/Amshaker/SwiftFormer
+- Pretrained Weights: https://huggingface.co/timm/swiftformer_s.dist_in1k
+
+### Research Paper 2
+
+RepViT: Revisiting Mobile CNN From ViT Perspective.
+
+IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2024.
+
+- DOI: https://doi.org/10.1109/CVPR52733.2024.01506
+- Original Repository: https://github.com/THU-MIG/RepViT
+- Pretrained Weights: https://huggingface.co/timm/repvit_m0_9.dist_300e_in1k
+
+### Dataset Reference
+
+Recht et al. (2019). Do ImageNet Classifiers Generalize to ImageNet?
+
+https://proceedings.mlr.press/v97/recht19a.html
+
+### Framework References
+
+- PyTorch: https://pytorch.org/
+- FastAPI: https://fastapi.tiangolo.com/
+- Three.js: https://threejs.org/
+- Hugging Face: https://huggingface.co/
+- timm: https://huggingface.co/docs/timm
+
+## 11. Limitations
+
+- Evaluation uses a subset of 300 images instead of the complete dataset.
+- Both models use pretrained weights rather than being trained from scratch.
+- Predictions may be incorrect for visually similar categories.
+- Performance depends on hardware and runtime conditions.
+- Live predictions depend on GitHub Codespaces availability.
+- The 3D visualization represents a conceptual comparison, not actual internal model activations.
+
+## 12. License and Acknowledgments
+
+Original research authors and pretrained model developers are acknowledged.
+
+The upstream model licenses are included in the weights directory. Third-party frontend library licenses are included in frontend/vendor.
+
+This project is developed for academic research, educational demonstration and comparative analysis.
+
+Do not upload private or sensitive images to the public demonstration.
