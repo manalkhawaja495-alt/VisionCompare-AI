@@ -1,0 +1,301 @@
+file,target,swiftformer_prediction,swiftformer_label,swiftformer_confidence,swiftformer_top1_correct,swiftformer_top5_correct,swiftformer_ms,repvit_prediction,repvit_label,repvit_confidence,repvit_top1_correct,repvit_top5_correct,repvit_ms
+imagenetv2-matched-frequency-format-val/185/024c53fd8983f39ba674e416ea275a197dbc5b8c.jpeg,185,185,Norfolk terrier,98.3005,1,1,47.428,185,Norfolk terrier,95.0974,1,1,53.48
+imagenetv2-matched-frequency-format-val/185/77e82d1a9740824ad0f9363e75b25c7a74eb55a2.jpeg,185,189,Lakeland terrier,32.9704,0,0,45.894,185,Norfolk terrier,36.9788,1,1,59.47
+imagenetv2-matched-frequency-format-val/343/727aec680759d4d7d33eea7790acc7c7f2a3e073.jpeg,343,343,warthog,99.7197,1,1,56.143,343,warthog,99.7806,1,1,46.901
+imagenetv2-matched-frequency-format-val/720/e72cfcdc31a54453acf49a12128c2a2aeb9a0aaf.jpeg,720,930,French loaf,69.5747,0,1,46.184,438,beaker,44.9738,0,1,42.572
+imagenetv2-matched-frequency-format-val/720/419c88128d29cba951a718f8ee3057530d4dd39a.jpeg,720,720,pill bottle,95.3812,1,1,39.763,720,pill bottle,80.6535,1,1,37.446
+imagenetv2-matched-frequency-format-val/182/0e7f25ffaf15862973a5bf49c0ec1a7d1e3b0a09.jpeg,182,182,Border terrier,98.3609,1,1,52.114,182,Border terrier,75.4828,1,1,41.63
+imagenetv2-matched-frequency-format-val/182/81c7866756d73b607afa7ae19c6da9123c89229a.jpeg,182,189,Lakeland terrier,50.9473,0,1,46.984,182,Border terrier,20.9802,1,1,34.194
+imagenetv2-matched-frequency-format-val/372/5b72fbb1eb60084be6100e9bfe2d6837113405a3.jpeg,372,372,baboon,99.1584,1,1,42.307,372,baboon,98.4563,1,1,43.242
+imagenetv2-matched-frequency-format-val/716/d6db95fd86245ba56a04adb0b90c0c1bdefd899e.jpeg,716,716,picket fence,98.9926,1,1,43.402,716,picket fence,89.9204,1,1,37.832
+imagenetv2-matched-frequency-format-val/178/cf6ebd00e4f094329e88aa896f942d3ffa00ce06.jpeg,178,690,oxcart,20.0117,0,1,79.244,178,Weimaraner,41.2361,1,1,37.592
+imagenetv2-matched-frequency-format-val/2/44957b36d883f826a81cf46d380b9f8919bfdba9.jpeg,2,2,great white shark,31.3373,1,1,50.324,2,great white shark,29.238,1,1,40.362
+imagenetv2-matched-frequency-format-val/577/7e49177dec7a2b9fe609d2430ccbeca2eb5a1fa9.jpeg,577,577,gong,98.7782,1,1,60.501,577,gong,73.0393,1,1,48.592
+imagenetv2-matched-frequency-format-val/577/44aac912e5ea74fb5446c3223bfe24e23b0c1b27.jpeg,577,577,gong,90.0067,1,1,50.227,577,gong,97.9621,1,1,40.76
+imagenetv2-matched-frequency-format-val/326/7ba96679b9a7cc747ef0d7e52c2732405395044e.jpeg,326,326,lycaenid,99.6223,1,1,55.889,326,lycaenid,99.7118,1,1,60.473
+imagenetv2-matched-frequency-format-val/114/eb877e04226c10145350fc5b680aefaaee7d6948.jpeg,114,114,slug,99.5295,1,1,38.686,114,slug,99.3109,1,1,55.335
+imagenetv2-matched-frequency-format-val/789/b7a9070083d19d4e0a486565035b3455bda31627.jpeg,789,789,shoji,96.5137,1,1,46.526,789,shoji,85.5274,1,1,43.644
+imagenetv2-matched-frequency-format-val/49/3c41d8394f93607fde5aa077505dbd88c3e2293c.jpeg,49,337,beaver,24.4936,0,0,43.223,337,beaver,20.7956,0,1,47.482
+imagenetv2-matched-frequency-format-val/49/7d623761cf4107884ad062f7e1b699356b8a8ac0.jpeg,49,50,American alligator,59.9126,0,1,45.793,50,American alligator,30.7222,0,1,41.702
+imagenetv2-matched-frequency-format-val/780/8455b4893c10c21bfff1591bfe801a9b734d9a47.jpeg,780,780,schooner,37.3672,1,1,33.682,536,dock,30.9107,0,0,122.729
+imagenetv2-matched-frequency-format-val/780/f47e4476f03acafe2abb84cddae608d7ea3786ab.jpeg,780,780,schooner,96.1609,1,1,98.442,780,schooner,91.2276,1,1,49.287
+imagenetv2-matched-frequency-format-val/85/f5e672c35616ca395437626736ecce13a9ab492a.jpeg,85,85,quail,99.1935,1,1,65.9,85,quail,98.5059,1,1,73.102
+imagenetv2-matched-frequency-format-val/926/855b8063ad515d450f4b4e12ac1f3f626ca901ca.jpeg,926,470,candle,48.0609,0,1,47.328,926,hot pot,40.1008,1,1,46.048
+imagenetv2-matched-frequency-format-val/926/aa72f4cba06412362de590d19958bfb3c875b86c.jpeg,926,987,corn,51.5606,0,0,73.656,521,Crock Pot,31.0564,0,1,33.635
+imagenetv2-matched-frequency-format-val/12/3d18d8462d07e9d37c35dad8450d9db1e7e07b7d.jpeg,12,12,house finch,69.6486,1,1,48.681,12,house finch,60.3928,1,1,42.799
+imagenetv2-matched-frequency-format-val/380/da7f6745e1244a60d6b989f6ddb56d294abd9a90.jpeg,380,380,titi,98.9249,1,1,54.464,380,titi,83.7301,1,1,35.202
+imagenetv2-matched-frequency-format-val/141/d6c34f4ceb8ce3a70c1768f5f7a58660a7a97841.jpeg,141,141,redshank,77.8358,1,1,35.58,141,redshank,93.3269,1,1,46.509
+imagenetv2-matched-frequency-format-val/525/0f022d1e2f2f02c5d8c63ade1989b887e0715489.jpeg,525,525,dam,67.6363,1,1,42.778,525,dam,21.6906,1,1,40.087
+imagenetv2-matched-frequency-format-val/717/5db05e1a4906c2194c4e8cefd64d92625c348341.jpeg,717,661,Model T,77.3904,0,1,44.367,661,Model T,67.0964,0,1,45.336
+imagenetv2-matched-frequency-format-val/183/d19fea8ebde93af8c71ae7df009ffdd5c4d80b6e.jpeg,183,265,toy poodle,60.6983,0,1,38.985,265,toy poodle,27.1917,0,1,44.084
+imagenetv2-matched-frequency-format-val/721/703ecb2153e19fe2b52e055378aa645d3b3f8969.jpeg,721,721,pillow,28.2007,1,1,49.506,750,quilt,18.3098,0,1,36.21
+imagenetv2-matched-frequency-format-val/987/649bf7f36a10573cf76ee7466e05d0fc5af611cb.jpeg,987,987,corn,82.9775,1,1,40.43,987,corn,84.7069,1,1,44.133
+imagenetv2-matched-frequency-format-val/184/f2a4fc7ca49d36afb684f9965e4a5074aae0a047.jpeg,184,184,Irish terrier,54.5986,1,1,58.079,184,Irish terrier,71.3618,1,1,49.07
+imagenetv2-matched-frequency-format-val/918/9c67c7c89401c60d6b8d2fa4f8422f0d6d9f7f2b.jpeg,918,918,crossword puzzle,95.5843,1,1,43.733,918,crossword puzzle,98.3062,1,1,41.322
+imagenetv2-matched-frequency-format-val/84/d97b190b929dfd93aba4ebe8ed79852f438520bb.jpeg,84,84,peacock,99.8364,1,1,43.694,84,peacock,98.889,1,1,35.437
+imagenetv2-matched-frequency-format-val/775/d843eb60ddb43d0f7cb67ea8d18e6640e023aa05.jpeg,775,775,sarong,97.6218,1,1,59.284,775,sarong,62.801,1,1,37.678
+imagenetv2-matched-frequency-format-val/77/a169e7bd8c1a2fc011ee4fbc84b5a13f04371210.jpeg,77,77,wolf spider,96.8933,1,1,49.046,77,wolf spider,84.8823,1,1,36.902
+imagenetv2-matched-frequency-format-val/327/b467d637c565c0c6b0400edc6a344e8d0aa31612.jpeg,327,327,starfish,98.2498,1,1,49.139,327,starfish,93.8651,1,1,56.184
+imagenetv2-matched-frequency-format-val/788/2d2be44e0b969846b1bc986f2c80f5371c942cf7.jpeg,788,630,Loafer,85.0197,0,1,51.986,630,Loafer,74.235,0,1,31.994
+imagenetv2-matched-frequency-format-val/744/eadecc83cf3482cc3c9a4c571200987ca83fecb7.jpeg,744,812,space shuttle,22.728,0,0,62.03,795,ski,24.6005,0,0,39.836
+imagenetv2-matched-frequency-format-val/46/0639fe9c62758a51cb679dbf288c872187c458a5.jpeg,46,40,American chameleon,98.1134,0,1,42.981,40,American chameleon,95.8698,0,1,37.941
+imagenetv2-matched-frequency-format-val/46/5a0a7432d5f993f2b2f62a7efc627a38c6e8d885.jpeg,46,42,agama,44.1697,0,0,46.514,40,American chameleon,32.8297,0,1,42.408
+imagenetv2-matched-frequency-format-val/636/9d22a9a8134ca544eb95470e945342c2d890a48b.jpeg,636,636,mailbag,94.0108,1,1,62.877,636,mailbag,85.9556,1,1,46.943
+imagenetv2-matched-frequency-format-val/890/f1e3f2df8e38c47d1b6af2c0e71d693ead9af0a7.jpeg,890,890,volleyball,94.4563,1,1,43.599,890,volleyball,90.5631,1,1,41.115
+imagenetv2-matched-frequency-format-val/631/56ba5f131b0ca820c96345484b6d433cb771c967.jpeg,631,968,cup,38.7784,0,1,105.962,720,pill bottle,18.5544,0,0,49.138
+imagenetv2-matched-frequency-format-val/255/36483f174c75e996c8cb3d0452ecb04b3a3f6152.jpeg,255,255,Leonberg,95.563,1,1,45.27,255,Leonberg,77.2428,1,1,35.128
+imagenetv2-matched-frequency-format-val/263/7dfe98487196a34c87368dfd76c25e184d68dbf9.jpeg,263,263,Pembroke,88.4557,1,1,59.6,263,Pembroke,42.2954,1,1,50.929
+imagenetv2-matched-frequency-format-val/899/68ac4cd36d796a792841c74c3535ac4b8cd27585.jpeg,899,572,goblet,92.7501,0,1,38.498,572,goblet,72.2582,0,1,38.772
+imagenetv2-matched-frequency-format-val/492/585901d8b7100f96a4b1973f5370c3aa57e42d03.jpeg,492,509,confectionery,57.5313,0,0,40.133,492,chest,24.1973,1,1,42.515
+imagenetv2-matched-frequency-format-val/492/2dbd60e0b8d8f90d068dca21bd846f500c3c2ccb.jpeg,492,588,hamper,27.7779,0,1,54.766,427,barrel,20.3639,0,1,92.193
+imagenetv2-matched-frequency-format-val/801/36319c9cdce9252b23b1f7820704128a6bcdd0e1.jpeg,801,801,snorkel,91.0954,1,1,57.606,801,snorkel,92.6773,1,1,40.308
+imagenetv2-matched-frequency-format-val/237/d59a091d521435e97392cdaa72ac997bbeae2312.jpeg,237,253,basenji,39.974,0,0,43.348,151,Chihuahua,61.4665,0,0,34.963
+imagenetv2-matched-frequency-format-val/461/5f44926c325e30d3f6536ad5d23ea5a1ed0b709b.jpeg,461,461,breastplate,52.0376,1,1,43.99,524,cuirass,52.3973,0,1,47.374
+imagenetv2-matched-frequency-format-val/698/dcae11c78c430ac16c228f8aef758964f5c71111.jpeg,698,663,monastery,60.845,0,1,45.646,698,palace,54.9852,1,1,53.398
+imagenetv2-matched-frequency-format-val/457/454d84cd968799d875a2ea9e86d49f78a5e90a39.jpeg,457,457,bow tie,58.4187,1,1,40.246,457,bow tie,36.8877,1,1,46.723
+imagenetv2-matched-frequency-format-val/808/5032f5ba936ef2b86156bc4994660cd19fd42da8.jpeg,808,808,sombrero,97.1231,1,1,51.009,808,sombrero,96.1409,1,1,139.491
+imagenetv2-matched-frequency-format-val/837/346645886af43d9a4cbaa652c39d79931d2c98f1.jpeg,837,642,marimba,32.1136,0,0,44.101,775,sarong,17.2858,0,0,49.446
+imagenetv2-matched-frequency-format-val/262/f09114a8c856d459758c579f8ce68dd5a1fe8487.jpeg,262,182,Border terrier,80.5688,0,1,41.031,182,Border terrier,39.7494,0,1,41.658
+imagenetv2-matched-frequency-format-val/262/5f4bc55d3a10abd4ea7f8731649551b9acc31bef.jpeg,262,151,Chihuahua,51.4298,0,1,38.399,151,Chihuahua,64.1566,0,1,30.102
+imagenetv2-matched-frequency-format-val/434/3b6769feedc7e7f91e889161896985bd200adf70.jpeg,434,327,starfish,51.6201,0,1,42.101,327,starfish,40.3793,0,1,44.478
+imagenetv2-matched-frequency-format-val/896/a647eaa8bdf708346937452f2def48dd07f314bd.jpeg,896,876,tub,39.0541,0,1,33.944,896,washbasin,37.9568,1,1,38.126
+imagenetv2-matched-frequency-format-val/451/449e2c816d21e44f4934a1e076f4f7c7b16c452a.jpeg,451,451,bolo tie,98.034,1,1,36.501,451,bolo tie,99.7631,1,1,36.762
+imagenetv2-matched-frequency-format-val/690/0f1006477d73ce5fcf8080681fa126e52a616820.jpeg,690,690,oxcart,99.4043,1,1,45.832,690,oxcart,94.3032,1,1,39.502
+imagenetv2-matched-frequency-format-val/690/3bd19206c2d967a3d138e63fee7c287539df713a.jpeg,690,562,fountain,56.9754,0,0,39.958,690,oxcart,25.6462,1,1,58.859
+imagenetv2-matched-frequency-format-val/469/d2044ca7247d94e1e39f35a9be26012aecca5e08.jpeg,469,883,vase,45.5822,0,1,30.692,469,caldron,79.9581,1,1,39.199
+imagenetv2-matched-frequency-format-val/236/92fcce5b4b6e9110e6fca4831906a2dc34a98ad7.jpeg,236,241,EntleBucher,44.4838,0,0,39.368,234,Rottweiler,42.9878,0,0,38.022
+imagenetv2-matched-frequency-format-val/699/cfb425903e50fa8b0183d7909478724a280f656c.jpeg,699,477,carpenter's kit,43.5888,0,1,43.342,558,flute,14.8973,0,0,38.423
+imagenetv2-matched-frequency-format-val/209/89629551d2cf87cda3675864095e5e539373b8fa.jpeg,209,209,Chesapeake Bay retriever,95.984,1,1,34.224,209,Chesapeake Bay retriever,88.9729,1,1,47.675
+imagenetv2-matched-frequency-format-val/467/41c6e474d14bec1409aeb7b34c3a2b6fbc10bb71.jpeg,467,467,butcher shop,75.153,1,1,28.41,467,butcher shop,88.8846,1,1,43.606
+imagenetv2-matched-frequency-format-val/231/ee1b167839470f274420b90fbece7adece3f76d1.jpeg,231,231,collie,99.5898,1,1,38.817,231,collie,98.6192,1,1,39.708
+imagenetv2-matched-frequency-format-val/493/8d7814b7b5f5fed2e7bcf106aceaeaad972a7174.jpeg,493,868,tray,43.3397,0,1,40.935,493,chiffonier,70.9991,1,1,39.242
+imagenetv2-matched-frequency-format-val/445/762ec9f02bcc0a1bbd0a5aefb056054b9854c0fb.jpeg,445,445,bikini,47.9549,1,1,30.888,445,bikini,49.6028,1,1,43.322
+imagenetv2-matched-frequency-format-val/489/4b998113ddd49a85a5a3abd70a79c69c9a4b27e1.jpeg,489,743,prison,98.7535,0,0,40.407,743,prison,98.4926,0,0,45.486
+imagenetv2-matched-frequency-format-val/489/c8eaa4d16acf9a9179845f75673a806e73d78919.jpeg,489,489,chainlink fence,96.5899,1,1,31.716,489,chainlink fence,91.8398,1,1,47.41
+imagenetv2-matched-frequency-format-val/214/4bf4617efc0a703505e3786b1f728d586ef88a71.jpeg,214,214,Gordon setter,96.0769,1,1,37.206,214,Gordon setter,89.9804,1,1,41.599
+imagenetv2-matched-frequency-format-val/214/15191882065693c0d9fb5cddc6f0720337e22ab3.jpeg,214,214,Gordon setter,98.8948,1,1,33.257,214,Gordon setter,93.3518,1,1,36.381
+imagenetv2-matched-frequency-format-val/814/a3009df9766a006e73d22ec9b510733404350911.jpeg,814,814,speedboat,42.3484,1,1,32.526,814,speedboat,28.9928,1,1,48.129
+imagenetv2-matched-frequency-format-val/814/81a4045da2c0e61aefe18e796d94290e59b41791.jpeg,814,814,speedboat,73.1797,1,1,60.435,814,speedboat,29.8285,1,1,37.532
+imagenetv2-matched-frequency-format-val/487/60237e702bb915e2f32c4ca0eae01ad7084f81c9.jpeg,487,590,hand-held computer,33.4033,0,1,35.225,458,brass,60.7176,0,1,41.179
+imagenetv2-matched-frequency-format-val/427/a3f7e3f1e682f1af32cee09ceba7233d2e7518e7.jpeg,427,427,barrel,99.8141,1,1,52.179,427,barrel,95.9643,1,1,36.015
+imagenetv2-matched-frequency-format-val/282/a3991d1d32b3ba44e0f8ba213a39cbb1e877e86a.jpeg,282,292,tiger,96.6506,0,1,40.558,292,tiger,97.8246,0,1,41.187
+imagenetv2-matched-frequency-format-val/420/34ce7688f718f2fc3c1db336f2139c6172c86da9.jpeg,420,420,banjo,98.9622,1,1,34.905,420,banjo,94.7071,1,1,44.872
+imagenetv2-matched-frequency-format-val/249/fbaa814ea06c7c2d34c4a438703286dcf6fa03e0.jpeg,249,248,Eskimo dog,43.3006,0,1,38.617,248,Eskimo dog,39.1912,0,1,50.471
+imagenetv2-matched-frequency-format-val/249/b435dc08b627ce95141f3f5b62e1b58b2755b5d1.jpeg,249,249,malamute,47.0186,1,1,41.281,248,Eskimo dog,33.1996,0,1,51.134
+imagenetv2-matched-frequency-format-val/847/b732a0e205344936bc8b6b0e1c7d2f63658b22fc.jpeg,847,847,tank,87.4356,1,1,41.515,847,tank,92.0961,1,1,51.128
+imagenetv2-matched-frequency-format-val/240/ae69597fc87ff7d94bd28f27b5ed9360facbb00f.jpeg,240,241,EntleBucher,82.5711,0,1,34.365,240,Appenzeller,62.0875,1,1,40.572
+imagenetv2-matched-frequency-format-val/240/deb265b8d2d936c2fc01453509c82b54a891bc55.jpeg,240,240,Appenzeller,58.9047,1,1,46.072,240,Appenzeller,71.5962,1,1,29.256
+imagenetv2-matched-frequency-format-val/247/5b6b568ede850ec70c46b85ef1bfd52d4660a452.jpeg,247,247,Saint Bernard,99.7743,1,1,33.381,247,Saint Bernard,99.8524,1,1,52.91
+imagenetv2-matched-frequency-format-val/411/988d1c35f262be079eee4a376049929478e06802.jpeg,411,909,wok,30.1052,0,0,35.008,909,wok,90.0064,0,0,33.999
+imagenetv2-matched-frequency-format-val/882/315ef4833e6294bc6fa6564cb34360c8d29f0267.jpeg,882,882,vacuum,22.6512,1,1,55.415,882,vacuum,35.7471,1,1,37.991
+imagenetv2-matched-frequency-format-val/815/6689022a8b28016edd8d7be83afa804ebce8b619.jpeg,815,815,spider web,94.7763,1,1,29.125,815,spider web,97.8845,1,1,43.16
+imagenetv2-matched-frequency-format-val/486/9d6b9d87ef9d14120f36c60ebffbbd63bab480d6.jpeg,486,486,cello,94.9141,1,1,44.925,486,cello,97.5136,1,1,49.174
+imagenetv2-matched-frequency-format-val/224/99b696b54d96e049c1da1090198bd4d972462f18.jpeg,224,224,groenendael,37.4533,1,1,37.247,256,Newfoundland,40.1549,0,1,37.588
+imagenetv2-matched-frequency-format-val/215/7ca801ab5f6d4f37a2628a1e974e498401ee1774.jpeg,215,215,Brittany spaniel,98.5909,1,1,34.458,215,Brittany spaniel,91.7928,1,1,40.654
+imagenetv2-matched-frequency-format-val/649/f85238faaedabd8aab2e3d2c9a927f4af6aff56d.jpeg,649,649,megalith,98.6877,1,1,42.484,649,megalith,97.91,1,1,37.537
+imagenetv2-matched-frequency-format-val/682/4128db67e8f9ed5526bd161fc727323ce6a09924.jpeg,682,682,obelisk,88.9753,1,1,36.005,682,obelisk,55.2581,1,1,41.531
+imagenetv2-matched-frequency-format-val/848/0711c2d50c044e4c37d398a4d3cbc90d0afb7d6b.jpeg,848,713,photocopier,9.52,0,0,35.611,859,toaster,9.5564,0,0,34.429
+imagenetv2-matched-frequency-format-val/622/0b66f2bb024dd4580155988183f3c1e554474581.jpeg,622,622,lens cap,36.5622,1,1,33.195,325,sulphur butterfly,30.9197,0,1,42.472
+imagenetv2-matched-frequency-format-val/410/00052e25908c707d53883a23cf203c00cb79bdb6.jpeg,410,410,apiary,98.5435,1,1,48.45,410,apiary,98.9331,1,1,39.902
+imagenetv2-matched-frequency-format-val/877/5ae485517a62cc2887eb7084f7c2dad013cb673c.jpeg,877,489,chainlink fence,34.435,0,1,54.281,704,parking meter,27.2672,0,1,37.898
+imagenetv2-matched-frequency-format-val/884/bda573d2be55177f2df2b6d2824cd1ba5fbda723.jpeg,884,873,triumphal arch,82.7354,0,1,34.913,884,vault,63.028,1,1,46.83
+imagenetv2-matched-frequency-format-val/277/1380d48b3f315f93128d400a14d93373b346dac6.jpeg,277,272,coyote,91.1209,0,0,37.975,276,hyena,36.6049,0,1,38.069
+imagenetv2-matched-frequency-format-val/879/f9cf11bb2bff44699f01d17e080e2afa0fd98424.jpeg,879,601,hoopskirt,90.6105,0,0,49.028,601,hoopskirt,78.0333,0,0,45.171
+imagenetv2-matched-frequency-format-val/421/fa2bca5685655ad2e1fea284a5890041071c3149.jpeg,421,421,bannister,95.4265,1,1,42.198,421,bannister,24.0861,1,1,49.393
+imagenetv2-matched-frequency-format-val/421/88797c39f3b12301a6d5ae8dda604dddde80127f.jpeg,421,741,prayer rug,26.3413,0,0,39.892,741,prayer rug,22.699,0,0,38.803
+imagenetv2-matched-frequency-format-val/284/2895291027a7b3a8ccbd533ac748940cac882619.jpeg,284,225,malinois,87.716,0,1,38.081,225,malinois,55.6138,0,1,50.289
+imagenetv2-matched-frequency-format-val/419/f0ccd4b910d6aaf498469f8464a69d5d12c791ff.jpeg,419,419,Band Aid,91.5315,1,1,40.335,419,Band Aid,80.3951,1,1,48.188
+imagenetv2-matched-frequency-format-val/108/c8e4f21b708c962dc0dd496ca52ef584ef704632.jpeg,108,393,anemone fish,96.5072,0,1,36.122,393,anemone fish,79.8946,0,1,50.052
+imagenetv2-matched-frequency-format-val/97/814c0625efee38e50105aefa4a856fe090bb6621.jpeg,97,97,drake,93.5252,1,1,46.16,97,drake,85.4734,1,1,35.256
+imagenetv2-matched-frequency-format-val/137/85e742d62e417d0f0146b1015a29375ce5255292.jpeg,137,136,European gallinule,49.3641,0,1,42.46,136,European gallinule,51.8153,0,1,43.995
+imagenetv2-matched-frequency-format-val/768/7e7e04b81483ecab6508fc165213d7bedd9d64d1.jpeg,768,768,rugby ball,80.9244,1,1,38.308,768,rugby ball,88.2387,1,1,45.947
+imagenetv2-matched-frequency-format-val/902/845f8ed80f0de6fcf8bea248e9fb6c8ec5cf4c31.jpeg,902,679,necklace,38.9901,0,1,39.156,902,whistle,42.0034,1,1,32.765
+imagenetv2-matched-frequency-format-val/333/9170eaeb28db4f28a86b6b251f0aad47906c107e.jpeg,333,333,hamster,98.7849,1,1,32.507,333,hamster,99.354,1,1,48.372
+imagenetv2-matched-frequency-format-val/562/95f4b1dcc13dbba25411ba13aeebd88fd5b50f35.jpeg,562,497,church,61.027,0,1,46.195,562,fountain,44.4039,1,1,34.054
+imagenetv2-matched-frequency-format-val/99/3450dda190855d4bbf780d3480eb20347a431360.jpeg,99,457,bow tie,9.88,0,0,36.001,589,hand blower,11.9922,0,0,42.481
+imagenetv2-matched-frequency-format-val/334/154c27cffeae429e2fd9b2b71a6bddfafb66ce23.jpeg,334,102,echidna,99.8621,0,1,37.069,102,echidna,99.0953,0,1,50.055
+imagenetv2-matched-frequency-format-val/536/3d742c3f52c33f900a9c4ece38b5e9cc29f179f2.jpeg,536,517,crane,86.7446,0,1,42.019,517,crane,48.6282,0,0,38.171
+imagenetv2-matched-frequency-format-val/704/8899b4d824d1a2de543a72d5b24be8b635cc092e.jpeg,704,762,restaurant,26.4612,0,0,41.942,762,restaurant,62.8239,0,0,42.272
+imagenetv2-matched-frequency-format-val/509/472639295f6d77bd52e2e5463292b5e901728e37.jpeg,509,860,tobacco shop,77.0867,0,1,42.564,860,tobacco shop,86.6919,0,0,32.65
+imagenetv2-matched-frequency-format-val/509/3538045bb7e352ff929ae781e02a761b5840acd9.jpeg,509,860,tobacco shop,58.1967,0,0,30.698,454,bookshop,19.2823,0,0,54.86
+imagenetv2-matched-frequency-format-val/199/6bb59577afbba5d3798f48ca009463994342e803.jpeg,199,199,Scotch terrier,98.1931,1,1,33.842,199,Scotch terrier,97.5122,1,1,39.427
+imagenetv2-matched-frequency-format-val/960/348558748044ef2b5b785eb8c88d1193723a8f69.jpeg,960,928,ice cream,84.6501,0,0,45.052,928,ice cream,80.6674,0,1,39.18
+imagenetv2-matched-frequency-format-val/960/d71a921c7ee2f6949c43e5f73c47c4016cafa776.jpeg,960,960,chocolate sauce,83.8291,1,1,51.609,960,chocolate sauce,25.9946,1,1,70.692
+imagenetv2-matched-frequency-format-val/538/f556cd3a4ae48166f59c0302cf3528d2e8e89d00.jpeg,538,538,dome,66.768,1,1,45.079,538,dome,34.6892,1,1,42.24
+imagenetv2-matched-frequency-format-val/967/1046fdff99b3ec8137a17eff62dc2faea6ce74f6.jpeg,967,505,coffeepot,89.6049,0,0,40.729,505,coffeepot,82.5446,0,0,34.191
+imagenetv2-matched-frequency-format-val/369/ab2c78b5a9ba12537378a45c61ad292c5acb37e2.jpeg,369,368,gibbon,55.9455,0,1,42.584,369,siamang,57.0516,1,1,39.827
+imagenetv2-matched-frequency-format-val/993/dcfc27b03ec6837db199726136fd2b102df1a2b0.jpeg,993,993,gyromitra,98.7683,1,1,35.983,993,gyromitra,98.6826,1,1,49.732
+imagenetv2-matched-frequency-format-val/597/f48db6f430bf66d53edffce4264b8ad32f91fded.jpeg,597,777,scabbard,35.6965,0,1,35.171,777,scabbard,67.5908,0,1,37.148
+imagenetv2-matched-frequency-format-val/563/d60ba4239974d753598aa78f59c34ee4be8da7bc.jpeg,563,418,ballpoint,72.889,0,1,39.302,563,fountain pen,40.6628,1,1,38.071
+imagenetv2-matched-frequency-format-val/107/e5795f0e7096a3cfea1fcef3bebfc95c9bd46d10.jpeg,107,107,jellyfish,99.9415,1,1,35.424,107,jellyfish,98.5928,1,1,38.457
+imagenetv2-matched-frequency-format-val/100/6f0be1a604102b9b4e9dbf661be8a6c784903238.jpeg,100,100,black swan,96.1495,1,1,40.981,100,black swan,99.7417,1,1,37.719
+imagenetv2-matched-frequency-format-val/935/2b898c3b5c26b7d105a00b5730b44b7c66f879a2.jpeg,935,935,mashed potato,35.3689,1,1,36.348,935,mashed potato,24.4597,1,1,47.429
+imagenetv2-matched-frequency-format-val/935/4399dd5997468fb6a3a65620cc714cd9f18127fa.jpeg,935,935,mashed potato,97.0531,1,1,35.699,935,mashed potato,97.8089,1,1,43.634
+imagenetv2-matched-frequency-format-val/96/33b7cbdda161923aae81d23fdb738787bf136c57.jpeg,96,93,hornbill,99.306,0,1,33.235,93,hornbill,98.8686,0,1,40.213
+imagenetv2-matched-frequency-format-val/599/f84b279af5329526282f97012ee59ece28b70f00.jpeg,599,599,honeycomb,99.6533,1,1,51.827,599,honeycomb,95.783,1,1,69.389
+imagenetv2-matched-frequency-format-val/760/2417439605ffe65eb180a4d31ad75a6d80f448e9.jpeg,760,651,microwave,98.9086,0,0,31.886,651,microwave,96.1073,0,0,35.774
+imagenetv2-matched-frequency-format-val/760/f5295da009c192eeecdd55a993894efc36183e96.jpeg,760,446,binder,36.6325,0,0,37.996,446,binder,7.6306,0,1,40.863
+imagenetv2-matched-frequency-format-val/304/a0ef7ccd45315230fdfcc138e912612106b59e01.jpeg,304,304,leaf beetle,26.0651,1,1,49.195,78,tick,71.5241,0,1,33.442
+imagenetv2-matched-frequency-format-val/65/bc908bbf12104a4b55c96e18dc315d2f3dc26a22.jpeg,65,65,sea snake,96.6958,1,1,35.574,65,sea snake,62.7554,1,1,38.026
+imagenetv2-matched-frequency-format-val/91/de1e5abb6a50d20b7dfaf0b08906dcb6d8a74e4c.jpeg,91,91,coucal,93.955,1,1,28.779,91,coucal,97.795,1,1,51.543
+imagenetv2-matched-frequency-format-val/303/bda5c2b8a1877642f683c89bc054e19c96134ed7.jpeg,303,303,long-horned beetle,45.6346,1,1,39.645,303,long-horned beetle,51.3091,1,1,32.043
+imagenetv2-matched-frequency-format-val/303/d1663dfcbbdb3e9e7686bbf2c91b8b4b4e3bef32.jpeg,303,303,long-horned beetle,99.9484,1,1,42.396,303,long-horned beetle,98.7557,1,1,85.358
+imagenetv2-matched-frequency-format-val/767/76dc78c16ea02aa3f2ee45208ffc84e61f2a5c3f.jpeg,767,626,lighter,88.675,0,0,39.944,626,lighter,58.546,0,0,39.445
+imagenetv2-matched-frequency-format-val/966/b65d8066e9d54fb607e21a3ac60668500f41df92.jpeg,966,879,umbrella,52.3957,0,0,37.952,701,parachute,12.5058,0,0,44.729
+imagenetv2-matched-frequency-format-val/734/4d59949ae36a8de91b00228cf1d76473f480515c.jpeg,734,436,beach wagon,40.6898,0,1,46.19,436,beach wagon,62.0682,0,0,39.095
+imagenetv2-matched-frequency-format-val/350/4ba6288d19e717312a0ca6479152a157d904a2f8.jpeg,350,350,ibex,98.4018,1,1,27.993,350,ibex,98.6061,1,1,55.117
+imagenetv2-matched-frequency-format-val/162/0a00fe689ffd3408491de19ea2037f8daa128a85.jpeg,162,162,beagle,98.6129,1,1,35.901,162,beagle,99.0309,1,1,37.973
+imagenetv2-matched-frequency-format-val/196/88a18df6ceeeddcf5a1968b115fca5f8970c9d33.jpeg,196,194,Dandie Dinmont,57.482,0,1,40.452,196,miniature schnauzer,47.1307,1,1,39.19
+imagenetv2-matched-frequency-format-val/968/9fb960b0e5f16f53a1d0f743043673a5bc7fa0f5.jpeg,968,967,espresso,93.9948,0,1,32.516,967,espresso,78.0597,0,1,42.523
+imagenetv2-matched-frequency-format-val/530/c93a4a0c07b5108a152c4038396bb2c5030d3780.jpeg,530,530,digital clock,74.3323,1,1,44.724,530,digital clock,77.3492,1,1,33.441
+imagenetv2-matched-frequency-format-val/530/46795d5c05ef9d0c72fdb87e524e0cc82b1554a7.jpeg,530,485,CD player,56.999,0,1,33.686,485,CD player,47.703,0,1,50.217
+imagenetv2-matched-frequency-format-val/395/9656e6bc91bb6574183b0dff955466e4eade94d4.jpeg,395,395,gar,69.6361,1,1,35.232,395,gar,40.6429,1,1,45.829
+imagenetv2-matched-frequency-format-val/361/ce62d8de387fcda807ac6a3926b9bc8894cd6886.jpeg,361,361,skunk,93.1109,1,1,45.649,361,skunk,92.1805,1,1,33.692
+imagenetv2-matched-frequency-format-val/198/73494eaecb37f0328f0a81a1c4e26ef7f50b824f.jpeg,198,197,giant schnauzer,69.195,0,1,35.505,197,giant schnauzer,48.4128,0,1,39.098
+imagenetv2-matched-frequency-format-val/508/750016568065a11f3574f069aa619f5f1c48c411.jpeg,508,527,desktop computer,34.043,0,0,35.098,527,desktop computer,29.1726,0,1,41.566
+imagenetv2-matched-frequency-format-val/508/94e14a8412fde7b9da7c76db5928fdad0164f8f7.jpeg,508,707,pay-phone,79.0929,0,0,37.941,707,pay-phone,34.409,0,0,41.002
+imagenetv2-matched-frequency-format-val/508/a8c1022d85ee33d4a99b9db955c53927a2f43173.jpeg,508,508,computer keyboard,96.5612,1,1,40.47,508,computer keyboard,88.6013,1,1,39.937
+imagenetv2-matched-frequency-format-val/914/93bd0187ab0994a089b64d2a7f675697f80cf9e7.jpeg,914,914,yawl,74.5195,1,1,35.31,914,yawl,49.9111,1,1,39.858
+imagenetv2-matched-frequency-format-val/43/1b477eff023f979b77b4c90b139593c78223a372.jpeg,43,43,frilled lizard,98.5287,1,1,43.351,43,frilled lizard,99.8639,1,1,37.426
+imagenetv2-matched-frequency-format-val/126/fcbef30c0356cf425bfb5aa887d615d1364384eb.jpeg,126,126,isopod,76.5538,1,1,40.116,126,isopod,61.1464,1,1,39.671
+imagenetv2-matched-frequency-format-val/976/0dc39bc970a04fb28593c1d7cb892c7ae3182e4b.jpeg,976,972,cliff,88.4405,0,1,42.882,976,promontory,55.7649,1,1,31.226
+imagenetv2-matched-frequency-format-val/976/e978357f33e82116d5cce86a5f8ce436bffb68eb.jpeg,976,978,seashore,78.3651,0,0,43.523,978,seashore,54.5542,0,1,35.804
+imagenetv2-matched-frequency-format-val/982/b358642aa0284b9eed3a42f9a77aed8e23461ffc.jpeg,982,457,bow tie,58.7736,0,1,32.187,982,groom,29.1014,1,1,37.81
+imagenetv2-matched-frequency-format-val/949/0829693a684af1abed7c358814b5a08591c07196.jpeg,949,949,strawberry,93.5395,1,1,40.195,949,strawberry,72.0967,1,1,43.497
+imagenetv2-matched-frequency-format-val/8/9fda791068c3d2a9964dd49b2349b529b000a398.jpeg,8,8,hen,95.9148,1,1,32.87,8,hen,91.3838,1,1,48.02
+imagenetv2-matched-frequency-format-val/26/03f00dbfc0c5e25f0edd1b6002512869dba98ef8.jpeg,26,44,alligator lizard,45.9178,0,1,41.423,44,alligator lizard,25.295,0,1,35.338
+imagenetv2-matched-frequency-format-val/26/a13acfdb3ce1831e9cd03398f0c5afa4672ce721.jpeg,26,26,common newt,94.6709,1,1,52.79,26,common newt,92.7012,1,1,32.886
+imagenetv2-matched-frequency-format-val/172/eb4f56fe5135225540b21ec17f0947f084d23ec9.jpeg,172,246,Great Dane,39.8208,0,1,30.264,172,whippet,38.6044,1,1,41.758
+imagenetv2-matched-frequency-format-val/172/5e3208326780b1aeae858ec02e39ac632ad96ff8.jpeg,172,172,whippet,74.2845,1,1,36.244,176,Saluki,51.3309,0,1,36.306
+imagenetv2-matched-frequency-format-val/340/db186cded3510c9b052746a1a735f5fc09be2710.jpeg,340,340,zebra,94.2825,1,1,39.556,340,zebra,99.2234,1,1,37.521
+imagenetv2-matched-frequency-format-val/382/1bd88b23eb9825897a94eefcd1d08af2f1fa7149.jpeg,382,382,squirrel monkey,95.6317,1,1,32.585,382,squirrel monkey,96.5572,1,1,35.887
+imagenetv2-matched-frequency-format-val/978/67aff83081ede8cc0c6e05b0fe2d4825b74bc798.jpeg,978,978,seashore,61.2025,1,1,39.589,978,seashore,36.7441,1,1,34.957
+imagenetv2-matched-frequency-format-val/144/b803884a65eec7c12445ee1afd7231ba87f8bce2.jpeg,144,144,pelican,89.9609,1,1,50.187,144,pelican,97.248,1,1,29.913
+imagenetv2-matched-frequency-format-val/940/9623dc3fc5e7af0bcb3e1e39b4162700b983258f.jpeg,940,521,Crock Pot,49.6141,0,0,30.81,521,Crock Pot,38.2558,0,1,47.042
+imagenetv2-matched-frequency-format-val/188/3705ee48b9b48a6d10af2170c670bd72000a7b68.jpeg,188,188,wire-haired fox terrier,76.361,1,1,38.251,188,wire-haired fox terrier,55.5365,1,1,42.694
+imagenetv2-matched-frequency-format-val/188/e6e23ff8f4a33825ab4a269e4c57d67a89377d6b.jpeg,188,265,toy poodle,31.3581,0,0,45.066,265,toy poodle,51.5006,0,0,55.708
+imagenetv2-matched-frequency-format-val/776/cddadaf0628d364ae574dae37daf2b71c35333a9.jpeg,776,776,sax,97.4224,1,1,40.955,776,sax,98.6854,1,1,32.322
+imagenetv2-matched-frequency-format-val/74/1d325c2b49420e6b2fe61de3ed139b4ad20f7d37.jpeg,74,72,black and gold garden spider,98.2137,0,1,37.547,72,black and gold garden spider,96.5812,0,1,39.113
+imagenetv2-matched-frequency-format-val/73/f4190ea462421e9f5d975d1eceb82ee02bfad1c2.jpeg,73,74,garden spider,60.384,0,1,35.073,74,garden spider,55.8534,0,1,42.879
+imagenetv2-matched-frequency-format-val/323/706ce189e688a832e807a87b9c3a7fce03a4f225.jpeg,323,323,monarch,99.566,1,1,34.176,323,monarch,99.0755,1,1,33.277
+imagenetv2-matched-frequency-format-val/912/4fa3d751f1465947f3f167e48e185dd2e79b0a50.jpeg,912,877,turnstile,38.3231,0,0,40.566,569,garbage truck,17.2103,0,1,40.812
+imagenetv2-matched-frequency-format-val/586/61a4d6c7c80d33e3510b212e878d5730657d010a.jpeg,586,586,half track,98.147,1,1,37.622,586,half track,93.9627,1,1,36.634
+imagenetv2-matched-frequency-format-val/89/3f73a097f5150a419a331e94214b5fa807ed567c.jpeg,89,129,spoonbill,85.476,0,0,43.255,129,spoonbill,57.8751,0,1,29.45
+imagenetv2-matched-frequency-format-val/89/3b39aec3115c7c6e9930bef88701287a4727b422.jpeg,89,89,sulphur-crested cockatoo,97.6225,1,1,33.284,89,sulphur-crested cockatoo,99.715,1,1,43.914
+imagenetv2-matched-frequency-format-val/915/bd4babdca765a286c79270682f3caae598b3aa64.jpeg,915,915,yurt,93.9304,1,1,33.253,915,yurt,80.2767,1,1,35.514
+imagenetv2-matched-frequency-format-val/129/220661417df8bb5e70df54b2d9bea25bf46d396c.jpeg,129,129,spoonbill,95.3436,1,1,46.393,129,spoonbill,79.1353,1,1,35.501
+imagenetv2-matched-frequency-format-val/519/2d5ff0487fad065297652b172ec2d4e31b6cf724.jpeg,519,412,ashcan,18.2538,0,0,36.902,637,mailbox,33.8937,0,0,42.853
+imagenetv2-matched-frequency-format-val/145/0426f6d7c3bed2ef2f2fe1e6a428cb17dd6f76b6.jpeg,145,145,king penguin,99.3148,1,1,38.037,145,king penguin,98.8682,1,1,45.054
+imagenetv2-matched-frequency-format-val/145/6f32d1a1ac488f4eca4efc7f316f82d3c83258c2.jpeg,145,145,king penguin,99.4255,1,1,43.656,145,king penguin,99.9498,1,1,44.079
+imagenetv2-matched-frequency-format-val/979/338cef53bc1e3fb6903bcbde092fce92b7709d69.jpeg,979,649,megalith,79.1748,0,0,41.408,649,megalith,71.4875,0,0,48.558
+imagenetv2-matched-frequency-format-val/0/efae46d9adcc5d4578a91a028a259703ebd85ffe.jpeg,0,0,tench,99.4587,1,1,38.018,0,tench,99.9204,1,1,33.921
+imagenetv2-matched-frequency-format-val/341/c463320685e25bff12399a3c1418e799fd7f4036.jpeg,341,343,warthog,97.9256,0,1,50.059,343,warthog,89.3879,0,1,38.695
+imagenetv2-matched-frequency-format-val/20/e5b2fa94ea43709bd6b2be2cbc84e0f0cc060e63.jpeg,20,20,water ouzel,99.256,1,1,35.348,20,water ouzel,99.9493,1,1,37.002
+imagenetv2-matched-frequency-format-val/20/a09a6dcddcc7d903a290bf3ecfe59c2c062e088e.jpeg,20,20,water ouzel,88.1883,1,1,33.914,20,water ouzel,99.5463,1,1,31.455
+imagenetv2-matched-frequency-format-val/379/f7d662d72ef11b8d8aae6283b253cd781b8fe6eb.jpeg,379,379,howler monkey,47.1081,1,1,32.701,381,spider monkey,36.441,0,1,46.01
+imagenetv2-matched-frequency-format-val/379/adfed1b1cfc417029ba4eee8d252dbe036ad78d5.jpeg,379,379,howler monkey,98.711,1,1,41.367,379,howler monkey,99.5336,1,1,34.559
+imagenetv2-matched-frequency-format-val/379/36c38b3ba3b131aad1ed64d665682d4e8daf58f8.jpeg,379,379,howler monkey,98.0864,1,1,37.308,379,howler monkey,98.9199,1,1,36.331
+imagenetv2-matched-frequency-format-val/180/42702981e4c783386d000a1d0b7a1cca439c14d9.jpeg,180,180,American Staffordshire terrier,68.4046,1,1,35.203,179,Staffordshire bullterrier,48.4282,0,1,50.836
+imagenetv2-matched-frequency-format-val/722/f17a7da73d654f05a5c9cabdab016c0211fa8b9c.jpeg,722,722,ping-pong ball,78.8478,1,1,34.045,722,ping-pong ball,53.6894,1,1,32.884
+imagenetv2-matched-frequency-format-val/722/0d3753dbbfec43dbcebe848e48795ff187ec8531.jpeg,722,642,marimba,87.9353,0,0,55.48,642,marimba,26.8445,0,0,30.454
+imagenetv2-matched-frequency-format-val/722/477b6ad431d7ae2314b9b3d1e0b9ec85533d06fb.jpeg,722,722,ping-pong ball,99.9984,1,1,38.69,722,ping-pong ball,99.8306,1,1,44.575
+imagenetv2-matched-frequency-format-val/234/ff93bbcc3ae2e9acb24e212c779768c3ea7853cd.jpeg,234,234,Rottweiler,62.2882,1,1,36.972,234,Rottweiler,78.0097,1,1,32.993
+imagenetv2-matched-frequency-format-val/462/394e61472e09fd0823b177b9e4c241425241c93a.jpeg,462,462,broom,49.4826,1,1,40.068,462,broom,14.8236,1,1,42.721
+imagenetv2-matched-frequency-format-val/465/a584400fb9fdecf282508b21e1616badcb018bbe.jpeg,465,652,military uniform,38.9514,0,1,41.327,652,military uniform,82.5136,0,1,38.289
+imagenetv2-matched-frequency-format-val/657/33940e3af1bef5316800b00c9b73ce57a5e5f9bd.jpeg,657,657,missile,57.1752,1,1,37.088,744,projectile,75.6262,0,1,37.763
+imagenetv2-matched-frequency-format-val/657/ed36f98769a20284d74c18e17fc346635c3a955a.jpeg,657,657,missile,86.3145,1,1,30.189,657,missile,72.0455,1,1,49.202
+imagenetv2-matched-frequency-format-val/453/b8e88e3552626cdd60d035e9a2735f246f34ae13.jpeg,453,526,desk,86.6977,0,0,32.263,526,desk,44.2368,0,0,37.094
+imagenetv2-matched-frequency-format-val/661/26d65b62054d67d6ac02e18f14a8736ca6fed0bb.jpeg,661,405,airship,18.909,0,0,34.285,670,motor scooter,12.3029,0,0,34.683
+imagenetv2-matched-frequency-format-val/834/d26099602469c8e79bd2e2d93ff607ee1d3ae7dc.jpeg,834,998,ear,24.0808,0,0,42.023,834,suit,5.5816,1,1,64.27
+imagenetv2-matched-frequency-format-val/666/5c1e0e3ba72a49bb01eb81816b6d297e44a8ead2.jpeg,666,666,mortar,95.8533,1,1,65.942,666,mortar,99.4827,1,1,42.159
+imagenetv2-matched-frequency-format-val/202/ee14c08efce18f03ee89ffa097ade07f28c31cf9.jpeg,202,202,soft-coated wheaten terrier,71.4152,1,1,44.807,202,soft-coated wheaten terrier,69.4911,1,1,34.419
+imagenetv2-matched-frequency-format-val/202/6c51460d0208e0b94d49a5f3fb332dbf4ca05529.jpeg,202,184,Irish terrier,42.4842,0,0,43.983,184,Irish terrier,54.7964,0,0,34.14
+imagenetv2-matched-frequency-format-val/202/05fff6d4f18982af270597c43669d76c2b786c5d.jpeg,202,202,soft-coated wheaten terrier,32.0957,1,1,40.528,802,snowmobile,12.8452,0,1,44.854
+imagenetv2-matched-frequency-format-val/692/61f6bbbe3de0c9275abe6ab7d009c9696cbbe7bb.jpeg,692,917,comic book,17.7952,0,1,53.646,917,comic book,84.0335,0,1,45.059
+imagenetv2-matched-frequency-format-val/659/c0b723232f57417e0d3a41e4305e320524b56afd.jpeg,659,910,wooden spoon,41.4404,0,1,32.079,910,wooden spoon,64.2084,0,1,55.231
+imagenetv2-matched-frequency-format-val/659/59758f82876af635d44a0900466eb40a994a8694.jpeg,659,659,mixing bowl,28.0145,1,1,36.661,659,mixing bowl,34.8113,1,1,35.204
+imagenetv2-matched-frequency-format-val/632/0f491dc68d5b7c4c44f59671919ccd1e75904610.jpeg,632,632,loudspeaker,99.4817,1,1,32.05,632,loudspeaker,88.9871,1,1,51.359
+imagenetv2-matched-frequency-format-val/894/896caec1bbe8bf7f130b13a80daa5b4de13e7933.jpeg,894,894,wardrobe,72.3094,1,1,31.392,894,wardrobe,37.6716,1,1,39.578
+imagenetv2-matched-frequency-format-val/894/af35dd1ac33f620543f6e01154469c68707703d8.jpeg,894,894,wardrobe,93.9842,1,1,48.705,894,wardrobe,92.2441,1,1,37.933
+imagenetv2-matched-frequency-format-val/894/8055f750c61544ffec8222f505a81ecfe825fa57.jpeg,894,894,wardrobe,35.428,1,1,33.423,831,studio couch,30.6039,0,0,35.376
+imagenetv2-matched-frequency-format-val/894/04ed7a2f80566bcf91487a5263d22c75b4244331.jpeg,894,894,wardrobe,67.9366,1,1,33.027,894,wardrobe,58.7127,1,1,106.849
+imagenetv2-matched-frequency-format-val/438/1d7f720857bdaef466dbe2a7131099901c99cb25.jpeg,438,438,beaker,89.2593,1,1,42.751,438,beaker,59.9121,1,1,45.629
+imagenetv2-matched-frequency-format-val/407/79634091911de4af8d825667872f0a05624d5552.jpeg,407,407,ambulance,93.8252,1,1,37.553,407,ambulance,77.059,1,1,41.365
+imagenetv2-matched-frequency-format-val/293/af21f8fb7a3e1ba53b6dc88903491775b3f20865.jpeg,293,293,cheetah,98.1187,1,1,38.327,293,cheetah,97.2193,1,1,47.548
+imagenetv2-matched-frequency-format-val/267/eb60f10ddd73edb4b146f5dbda0d86a67eb783ec.jpeg,267,267,standard poodle,37.038,1,1,34.531,267,standard poodle,40.4686,1,1,70.761
+imagenetv2-matched-frequency-format-val/409/5d97844c01cc2d5d53280a5857a3ea95fa2afbe5.jpeg,409,409,analog clock,82.4233,1,1,30.882,409,analog clock,44.352,1,1,35.052
+imagenetv2-matched-frequency-format-val/436/1d226f08a071c85dab68e451c0a2334c74bfdb6f.jpeg,436,609,jeep,56.1644,0,1,31.093,609,jeep,66.7434,0,1,54.728
+imagenetv2-matched-frequency-format-val/436/5f8fc6bd75e3a1fc0c67092973b5eb89120cbf26.jpeg,436,734,police van,94.4201,0,1,32.727,407,ambulance,49.4048,0,1,34.035
+imagenetv2-matched-frequency-format-val/658/e0201f5b2e0169b07c0b2a98bff435603116df43.jpeg,658,658,mitten,97.7669,1,1,52.551,658,mitten,98.9764,1,1,52.541
+imagenetv2-matched-frequency-format-val/694/5995332875ad44fd3eaa54dd2a862cdf8ca6cfb2.jpeg,694,694,paddlewheel,86.4733,1,1,37.537,975,lakeside,43.8871,0,1,36.629
+imagenetv2-matched-frequency-format-val/464/312ca7601d1bf2a2764ec9738636170490a75cec.jpeg,464,523,crutch,41.7317,0,1,44.676,597,holster,33.6441,0,1,37.043
+imagenetv2-matched-frequency-format-val/497/56b470469f1f119c18d486b3c3b40080e976eb64.jpeg,497,884,vault,82.7874,0,0,38.064,884,vault,72.7977,0,0,43.157
+imagenetv2-matched-frequency-format-val/235/f9d903174b1275542592415b54f583c1c84d5581.jpeg,235,235,German shepherd,64.6516,1,1,39.069,225,malinois,67.3074,0,1,33.27
+imagenetv2-matched-frequency-format-val/605/9eacca8650c19eeab917671d6e9bc4d4a5f0c7be.jpeg,605,605,iPod,32.907,1,1,32.854,605,iPod,39.6141,1,1,51.465
+imagenetv2-matched-frequency-format-val/857/570ce89464bbe453d7cad8d2bb7c2111bbbf65a9.jpeg,857,857,throne,73.7234,1,1,42.391,857,throne,74.7501,1,1,38.571
+imagenetv2-matched-frequency-format-val/861/a673cfdbd3e78d72f4c2c57e94c5fcc1d3deedad.jpeg,861,961,dough,15.1401,0,0,41.216,961,dough,31.4806,0,0,39.079
+imagenetv2-matched-frequency-format-val/633/c1a860c80339676cc3a22a21774306e03e13c840.jpeg,633,686,oil filter,42.5195,0,0,50.254,818,spotlight,27.6113,0,0,33.501
+imagenetv2-matched-frequency-format-val/275/85ab55dc61947f1aba4e229deb2a3430ab15edfb.jpeg,275,276,hyena,99.4336,0,1,47.772,276,hyena,67.518,0,0,41.992
+imagenetv2-matched-frequency-format-val/423/8305240964229e52dedd8da4dc61438317a8893e.jpeg,423,792,shovel,47.8396,0,0,47.178,634,lumbermill,20.4753,0,0,30.943
+imagenetv2-matched-frequency-format-val/843/febae53131b79541ca08b1a4ce37d33b54715c70.jpeg,843,843,swing,85.1442,1,1,53.793,843,swing,94.7165,1,1,52.02
+imagenetv2-matched-frequency-format-val/620/46ddfa57d7a8b81a010d01de6156695ec7b5d357.jpeg,620,681,notebook,92.4949,0,1,49.383,681,notebook,86.0893,0,1,49.233
+imagenetv2-matched-frequency-format-val/415/be44a7c832a63e7fb71923e34ff572f393801ea6.jpeg,415,963,pizza,86.9102,0,0,40.528,963,pizza,54.3646,0,0,41.924
+imagenetv2-matched-frequency-format-val/243/5114b1a4e6e462f6bdd7ea85fc3092bd7c40c601.jpeg,243,242,boxer,31.8518,0,1,32.714,243,bull mastiff,23.7274,1,1,45.61
+imagenetv2-matched-frequency-format-val/288/640570c7c9db231b5a2bca671131e430c1ab6f4e.jpeg,288,288,leopard,99.1483,1,1,38.634,288,leopard,97.4328,1,1,29.297
+imagenetv2-matched-frequency-format-val/826/7759414d0b66e558376eb1aa6e599e6b1bff0512.jpeg,826,531,digital watch,87.877,0,1,37.809,531,digital watch,82.8607,0,0,32.524
+imagenetv2-matched-frequency-format-val/687/aafd16d90f5b0a557923f7be3deb237f2768ead9.jpeg,687,687,organ,88.3998,1,1,35.554,687,organ,74.76,1,1,43.23
+imagenetv2-matched-frequency-format-val/441/43bbc74366005f53d6db75be67d64f4423a20513.jpeg,441,441,beer glass,96.3162,1,1,33.024,441,beer glass,90.8104,1,1,35.187
+imagenetv2-matched-frequency-format-val/441/0591a39d0fac433394335dd649c073376d24ecbc.jpeg,441,441,beer glass,47.3605,1,1,43.764,441,beer glass,53.7526,1,1,48.446
+imagenetv2-matched-frequency-format-val/819/a1f32a713635af4a134aaee215b7845c02a43e67.jpeg,819,819,stage,78.4847,1,1,40.244,819,stage,78.5232,1,1,46.55
+imagenetv2-matched-frequency-format-val/674/bbb809e76d829c9d67dd8d79252b00925eb2be3d.jpeg,674,772,safety pin,30.8631,0,0,36.466,674,mousetrap,28.1508,1,1,31.504
+imagenetv2-matched-frequency-format-val/219/0d3fed4b4d2c1e242ab6386221d537ef47bae3fe.jpeg,219,219,cocker spaniel,93.0109,1,1,44.125,219,cocker spaniel,64.3272,1,1,33.2
+imagenetv2-matched-frequency-format-val/226/75b67b9674b59c89ce726aa73bb4f1b3b144a3d9.jpeg,226,226,briard,96.7496,1,1,36.198,226,briard,93.8139,1,1,39.761
+imagenetv2-matched-frequency-format-val/414/057c3f01a59be9be182b55239b9f56358b9708ef.jpeg,414,593,harmonica,14.8238,0,0,37.531,558,flute,16.0725,0,0,39.097
+imagenetv2-matched-frequency-format-val/242/7a2dfb1da7f0c1e96749afb4d70b110152685bcf.jpeg,242,151,Chihuahua,24.3052,0,1,40.581,151,Chihuahua,32.7972,0,1,43.647
+imagenetv2-matched-frequency-format-val/887/09ce634241916e5598f946ace6565a59aac19c01.jpeg,887,887,vestment,78.7034,1,1,32.663,887,vestment,85.414,1,1,40.32
+imagenetv2-matched-frequency-format-val/413/52e16b3ef6b6da9490ae86ff535e06ea8f38f6a2.jpeg,413,652,military uniform,56.5553,0,1,31.376,413,assault rifle,78.5526,1,1,32.946
+imagenetv2-matched-frequency-format-val/880/de2850d2caf129955f623103c1050a0fb84e2904.jpeg,880,880,unicycle,56.7595,1,1,42.612,880,unicycle,65.4067,1,1,38.707
+imagenetv2-matched-frequency-format-val/628/3b0bb920c4f42897ca3def831b73ee6b19c990be.jpeg,628,628,liner,97.024,1,1,34.566,628,liner,92.5832,1,1,36.19
+imagenetv2-matched-frequency-format-val/422/d679e92a2e4de403b28148e4486a54842143a3ef.jpeg,422,422,barbell,91.3185,1,1,34.577,422,barbell,91.3406,1,1,34.44
+imagenetv2-matched-frequency-format-val/449/deeba73c28102663505eb441279594302f10183d.jpeg,449,703,park bench,84.7527,0,1,40.944,706,patio,49.9561,0,1,41.865
+imagenetv2-matched-frequency-format-val/644/c44863d154db67294671bc71a0526d70c72f968d.jpeg,644,644,matchstick,64.7611,1,1,27.184,644,matchstick,95.6371,1,1,34.734
+imagenetv2-matched-frequency-format-val/688/25f3704496834e12ceab31ef3aa0cd6ab55be442.jpeg,688,688,oscilloscope,99.8398,1,1,41.443,688,oscilloscope,97.7294,1,1,30.148
+imagenetv2-matched-frequency-format-val/816/2875d58e19d055383e6bc006554f90f29f704860.jpeg,816,816,spindle,98.1057,1,1,33.015,816,spindle,72.3307,1,1,52.046
+imagenetv2-matched-frequency-format-val/447/322303b74e66a76f79f9dfd72d0e18eef7e3bd35.jpeg,447,447,binoculars,92.2044,1,1,44.476,447,binoculars,97.1672,1,1,37.643
+imagenetv2-matched-frequency-format-val/216/53e4888d975341a6279ad7cb76f6f1a23d41388f.jpeg,216,257,Great Pyrenees,56.1022,0,1,44.945,244,Tibetan mastiff,39.2696,0,1,37.13
+imagenetv2-matched-frequency-format-val/952/4974cb8524d9a5f1cce3d55daf1cac7e07005e69.jpeg,952,923,plate,14.1205,0,0,42.326,923,plate,31.7477,0,0,34.8
+imagenetv2-matched-frequency-format-val/952/8ec53eaf274a8c9ccc5419eb39543b957189f09a.jpeg,952,582,grocery store,45.4947,0,0,36.731,582,grocery store,50.4047,0,0,32.191
+imagenetv2-matched-frequency-format-val/503/94daa6c3751312b60dd6633d536cfff1a109289d.jpeg,503,503,cocktail shaker,62.9593,1,1,32.959,503,cocktail shaker,27.3512,1,1,42.732
+imagenetv2-matched-frequency-format-val/33/feec939d2c2f4bbc37328b48e30bf6ca0516e0b9.jpeg,33,33,loggerhead,98.3853,1,1,34.586,33,loggerhead,99.4898,1,1,36.59
+imagenetv2-matched-frequency-format-val/997/b027bb180dbd4f2c8cc6e01fe2dd51a7d92dd3b0.jpeg,997,997,bolete,99.0966,1,1,34.96,997,bolete,98.8436,1,1,41.016
+imagenetv2-matched-frequency-format-val/60/802ebc76cf00f36184b6007ce2a939999b3cfb3c.jpeg,60,60,night snake,97.4081,1,1,36.508,60,night snake,89.7901,1,1,47.451
+imagenetv2-matched-frequency-format-val/60/670d76913064dc20e61e6d30a4a3a30234af18a9.jpeg,60,54,hognose snake,73.2227,0,1,38.484,54,hognose snake,67.7438,0,1,32.279
+imagenetv2-matched-frequency-format-val/339/baf6cee9263abcc0f2ca5e6cca0a597b4e53630b.jpeg,339,339,sorrel,73.295,1,1,32.408,339,sorrel,90.1529,1,1,41.624
+imagenetv2-matched-frequency-format-val/796/da435056afd3f33bfe66e15b9cc7c4f120c1c020.jpeg,796,796,ski mask,44.7642,1,1,40.977,796,ski mask,41.9135,1,1,48.593
+imagenetv2-matched-frequency-format-val/796/6939196123e8428ff26c82c84ca3a66b1bc94dcc.jpeg,796,797,sleeping bag,30.7524,0,0,34.334,796,ski mask,14.7435,1,1,34.382
+imagenetv2-matched-frequency-format-val/134/e5c682d25a4b54262fb2e0bc2bd9bdb881977bdd.jpeg,134,134,crane,78.4902,1,1,33.795,134,crane,55.9335,1,1,36.96
+imagenetv2-matched-frequency-format-val/301/a8e0e23059902c7850c9ed31730f185304be51fc.jpeg,301,304,leaf beetle,65.7961,0,0,37.336,304,leaf beetle,88.5471,0,1,44.165
+imagenetv2-matched-frequency-format-val/939/7d2b4a478b348347a494b7209c78e318fbde9251.jpeg,939,939,zucchini,39.068,1,1,32.434,939,zucchini,67.5017,1,1,32.061
+imagenetv2-matched-frequency-format-val/595/912c068f4b928139a67cf092f107464355b46cd8.jpeg,595,595,harvester,99.4414,1,1,33.996,595,harvester,92.9681,1,1,31.934
+imagenetv2-matched-frequency-format-val/901/c7e60e683f10b6441957a79b3025ac756959081d.jpeg,901,725,pitcher,79.5241,0,0,42.248,725,pitcher,91.0513,0,0,44.42
+imagenetv2-matched-frequency-format-val/102/8f5421de909f9b01bdd0f31961096bed0f689638.jpeg,102,102,echidna,99.2332,1,1,36.205,102,echidna,99.4933,1,1,44.016
+imagenetv2-matched-frequency-format-val/192/f1978226b4f13a5ef01a8cbd3b2f5686e00ae66e.jpeg,192,280,grey fox,58.052,0,1,38.78,280,grey fox,14.9858,0,0,45.324
+imagenetv2-matched-frequency-format-val/192/05779347e96fe8d19866c2f304896bb0d199a5a5.jpeg,192,192,cairn,99.7719,1,1,35.67,192,cairn,98.6119,1,1,33.729
+imagenetv2-matched-frequency-format-val/166/23ff62ac228c981be7092cb1a54635724175bd9c.jpeg,166,172,whippet,34.4637,0,1,33.598,170,Irish wolfhound,31.7752,0,1,35.086
+imagenetv2-matched-frequency-format-val/998/196b2426253906482260110a4180438726265cdb.jpeg,998,998,ear,96.8611,1,1,38.884,998,ear,97.3614,1,1,41.898
+imagenetv2-matched-frequency-format-val/157/44d625919ae9c4d3bf154c839c054b176bd2774f.jpeg,157,157,papillon,99.4423,1,1,45.529,157,papillon,99.2248,1,1,34.766
+imagenetv2-matched-frequency-format-val/391/9cf18b22c421b63e3e9816402b92ce2d02d80f6e.jpeg,391,391,coho,97.8537,1,1,41.828,391,coho,95.2119,1,1,41.316
+imagenetv2-matched-frequency-format-val/391/b1745bb6175ce5ba3fa792eed2347ec75b6debd9.jpeg,391,389,barracouta,53.7535,0,1,38.064,389,barracouta,54.3409,0,1,38.64
+imagenetv2-matched-frequency-format-val/168/1d9643fea39baae28583a1d40682c89dc7388582.jpeg,168,163,bloodhound,98.9789,0,1,33.289,163,bloodhound,78.8277,0,1,29.204
+imagenetv2-matched-frequency-format-val/558/b34f9f334ebb59086ca10dfc1f45a398be4c14ee.jpeg,558,699,panpipe,99.8163,0,1,33.006,699,panpipe,99.4466,0,1,32.35
+imagenetv2-matched-frequency-format-val/331/29feab9427e7995c666fd86ca4f7911e28d29caf.jpeg,331,331,hare,97.9033,1,1,29.955,331,hare,82.5438,1,1,46.398
+imagenetv2-matched-frequency-format-val/309/09aa12580b5923cb79f5e41ed2848b05027d0e2c.jpeg,309,309,bee,91.1923,1,1,35.873,309,bee,95.8329,1,1,36.116
+imagenetv2-matched-frequency-format-val/752/2f8b9a4adc44dd8c1841fb0e22b7269a09170465.jpeg,752,621,lawn mower,46.2838,0,0,38.632,428,barrow,18.8813,0,0,43.952
+imagenetv2-matched-frequency-format-val/560/953f9915052e94428fa93ed3d2ba73c36ecea3b4.jpeg,560,560,football helmet,98.4575,1,1,38.371,560,football helmet,98.608,1,1,36.756
+imagenetv2-matched-frequency-format-val/336/6ec987ad47aa9bb382376cb200ddbeb6a8b76c3b.jpeg,336,336,marmot,99.5049,1,1,41.339,336,marmot,99.724,1,1,31.022
+imagenetv2-matched-frequency-format-val/92/c29fd727ef4fc78bf69c2ae9254acf6f7e1c27d9.jpeg,92,92,bee eater,98.9115,1,1,29.503,92,bee eater,98.5111,1,1,34.102
+imagenetv2-matched-frequency-format-val/764/d0dd3891a83216be3266387f0821056b590d9f18.jpeg,764,413,assault rifle,39.2924,0,1,35.257,764,rifle,53.1006,1,1,50.816
+imagenetv2-matched-frequency-format-val/338/2b2ffde2103a56b1a4c36f3dbbe4cfd3859ca5be.jpeg,338,338,guinea pig,97.349,1,1,35.103,338,guinea pig,65.1215,1,1,33.933
+imagenetv2-matched-frequency-format-val/95/ff223e6a72a1763e02bdf50bf4402e5edc46c11a.jpeg,95,95,jacamar,96.589,1,1,37.859,95,jacamar,94.7531,1,1,57.039
+imagenetv2-matched-frequency-format-val/551/e032879aa16190d0147e41faf0955378fa96f9d6.jpeg,551,585,hair spray,24.4193,0,1,39.458,631,lotion,35.8646,0,1,33.68
+imagenetv2-matched-frequency-format-val/909/8b3962251a5ab93c000c1f9a15ab8a3ef70a47e4.jpeg,909,567,frying pan,68.4021,0,1,27.368,567,frying pan,63.5595,0,1,44.061
