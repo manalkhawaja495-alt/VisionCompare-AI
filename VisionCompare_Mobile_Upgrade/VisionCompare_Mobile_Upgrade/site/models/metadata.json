@@ -1,0 +1,28 @@
+[
+  {
+    "id": "swiftformer",
+    "name": "SwiftFormer-S",
+    "architecture": "swiftformer_s.dist_in1k",
+    "paper_top1": 78.5,
+    "paper_params_m": 6.1,
+    "paper_gmacs": 1.0,
+    "repo": "timm/swiftformer_s.dist_in1k",
+    "parameters": 6092128,
+    "checkpoint_mib": 23.31,
+    "onnx_file": "models/swiftformer.onnx",
+    "onnx_mib": 23.337
+  },
+  {
+    "id": "repvit",
+    "name": "RepViT-M0.9",
+    "architecture": "repvit_m0_9.dist_300e_in1k",
+    "paper_top1": 78.7,
+    "paper_params_m": 5.1,
+    "paper_gmacs": 0.8,
+    "repo": "timm/repvit_m0_9.dist_300e_in1k",
+    "parameters": 5489328,
+    "checkpoint_mib": 21.203,
+    "onnx_file": "models/repvit.onnx",
+    "onnx_mib": 21.034
+  }
+]

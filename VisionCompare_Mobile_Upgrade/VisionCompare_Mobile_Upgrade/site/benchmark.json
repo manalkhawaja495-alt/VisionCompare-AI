@@ -1,0 +1,70 @@
+{
+  "status": "measured",
+  "dataset": "ImageNetV2 matched-frequency",
+  "source": "https://huggingface.co/datasets/vaishaal/ImageNetV2",
+  "archive_images": 10000,
+  "samples": 300,
+  "unique_classes": 250,
+  "seed": 42,
+  "device": "CPU",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "threads": 2,
+  "torch_version": "2.16.0+cpu",
+  "timm_version": "1.0.32",
+  "preprocessing": {
+    "input_size": [
+      3,
+      224,
+      224
+    ],
+    "interpolation": "bicubic",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "crop_pct": 0.95,
+    "crop_mode": "center"
+  },
+  "timing": "Forward pass only; batch size 1; three warmups; alternating order",
+  "agreement": 76.33,
+  "models": [
+    {
+      "id": "swiftformer",
+      "name": "SwiftFormer-S",
+      "architecture": "swiftformer_s.dist_in1k",
+      "paper_top1": 78.5,
+      "paper_params_m": 6.1,
+      "paper_gmacs": 1.0,
+      "repo": "timm/swiftformer_s.dist_in1k",
+      "parameters": 6092128,
+      "checkpoint_mib": 23.31,
+      "top1": 58.33,
+      "top5": 82.67,
+      "mean_ms": 41.041,
+      "median_ms": 39.507,
+      "p95_ms": 55.889
+    },
+    {
+      "id": "repvit",
+      "name": "RepViT-M0.9",
+      "architecture": "repvit_m0_9.dist_300e_in1k",
+      "paper_top1": 78.7,
+      "paper_params_m": 5.1,
+      "paper_gmacs": 0.8,
+      "repo": "timm/repvit_m0_9.dist_300e_in1k",
+      "parameters": 5489328,
+      "checkpoint_mib": 21.203,
+      "top1": 62.0,
+      "top5": 85.33,
+      "mean_ms": 42.545,
+      "median_ms": 40.341,
+      "p95_ms": 55.708
+    }
+  ]
+}

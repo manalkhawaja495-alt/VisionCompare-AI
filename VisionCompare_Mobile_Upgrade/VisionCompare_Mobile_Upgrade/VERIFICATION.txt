@@ -1,0 +1,14 @@
+Both checkpoints exported from the existing real PyTorch weights to ONNX opset 17.
+ONNX checker passed both files. Browser test used a 390 x 844 mobile-sized Chromium viewport,
+local static file hosting only, no FastAPI server, all non-local requests blocked.
+Both AI models returned real results for each of the three original sample images.
+Top-1 predictions matched the original PyTorch pipeline on all six model/sample pairs:
+swiftformer / example-1.jpg: Norfolk terrier
+swiftformer / example-2.jpg: Lakeland terrier
+swiftformer / example-3.jpg: warthog
+repvit / example-1.jpg: Norfolk terrier
+repvit / example-2.jpg: Norfolk terrier
+repvit / example-3.jpg: warthog
+No horizontal page overflow, remote requests, or browser page errors.
+Tested in desktop Chromium with mobile emulation; actual physical mobile devices and the live
+Hugging Face deployment still need verification. Browser resize and measured timings can differ.

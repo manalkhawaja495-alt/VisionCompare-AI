@@ -1,0 +1,23 @@
+VISIONCOMPARE AI — BROWSER-ONLY DEMO
+Manal Khawaja and Amema Meer
+
+One-time upload:
+1. Extract this entire ZIP (not just the Python file) into the original
+   VisionCompare-AI project folder. The extracted folder must be named
+   VisionCompare_Mobile_Upgrade, with site and publish_mobile.py inside.
+2. Open your original local project in VS Code. In its PowerShell terminal:
+   .\.venv\Scripts\python.exe .\VisionCompare_Mobile_Upgrade\publish_mobile.py --confirm-public
+   If not logged in, run .\.venv\Scripts\hf.exe auth login and retry.
+   Use your own Hugging Face account's write token. Do not share the token.
+3. Wait for the upload. Refresh:
+   https://huggingface.co/spaces/manal-mk/visioncompare-ai
+4. Stop your Codespace, then test a sample from a recent mobile browser.
+   The first comparison downloads the models and runtime; Wi-Fi is recommended.
+5. Share the Hugging Face link when both model predictions work.
+
+The original GitHub project, Python FastAPI backend, model repositories and
+measured benchmark remain unchanged. The website uses local ONNX inference
+instead of contacting the Codespace. Old phone browsers or low-memory phones
+may still have trouble; image preprocessing and inference timing differ slightly
+from the original Python server. The optional REST API remains available only
+when the original backend is running (for the instructor's API demonstration).
